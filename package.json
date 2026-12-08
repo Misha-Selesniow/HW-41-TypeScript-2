@@ -1,0 +1,33 @@
+{
+  "name": "offline-demo",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-community/netinfo": "12.0.1",
+    "@tanstack/query-async-storage-persister": "^5.108.1",
+    "@tanstack/react-query": "^5.108.1",
+    "@tanstack/react-query-persist-client": "^5.108.1",
+    "expo": "~58.1.0",
+    "expo-status-bar": "~58.0.5",
+    "react": "19.3.0",
+    "react-native": "0.88.1"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "eslint": "^9.0.0",
+    "eslint-config-expo": "~58.0.4",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "build:exercises": "tsc --project tsconfig.exercises.json",
+    "watch:exercises": "tsc --project tsconfig.exercises.json --watch",
+    "build:exercises:es6": "tsc --project tsconfig.exercises.json --target ES2015 --outDir dist/exercises-es6",
+    "lint": "expo lint"
+  },
+  "private": true
+}

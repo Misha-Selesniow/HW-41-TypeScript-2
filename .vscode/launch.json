@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug TypeScript exercises",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/dist/exercises/typescript-basics.js",
+      "preLaunchTask": "Build TypeScript exercises",
+      "sourceMaps": true,
+      "outFiles": ["${workspaceFolder}/dist/exercises/**/*.js"]
+    }
+  ]
+}

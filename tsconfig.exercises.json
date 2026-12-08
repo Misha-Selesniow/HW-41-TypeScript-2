@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES5",
+    "ignoreDeprecations": "6.0",
+    "module": "CommonJS",
+    "strict": true,
+    "rootDir": "exercises",
+    "outDir": "dist/exercises",
+    "sourceMap": true,
+    "inlineSources": true,
+    "skipLibCheck": true
+  },
+  "include": ["exercises/**/*.ts"]
+}
